@@ -1,0 +1,13 @@
+# デモ全体の設定（すべて架空データ用）
+data:
+  n_samples: 300   # 生成する架空サンプル数
+  seed: 42
+
+model:
+  cv_folds: 5      # 交差検証の分割数
+  seed: 0
+
+inverse_design:
+  n_candidates: 20000  # 逆解析で生成・評価する候補配合の数
+  top_n: 10            # 推奨として表示する件数
+  seed: 0

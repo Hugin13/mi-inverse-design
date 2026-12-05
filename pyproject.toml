@@ -1,0 +1,27 @@
+[project]
+name = "mi-inverse-design-demo"
+version = "0.1.0"
+description = "架空データで動かすマテリアルズ・インフォマティクス（MI）配合逆解析デモ（marimo + ElasticNet）"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "marimo>=0.17",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "plotly>=6.0",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
